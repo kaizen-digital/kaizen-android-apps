@@ -26,9 +26,19 @@ Read the full [privacy policy](PRIVACY.md).
 
 ## Apps
 
-The first apps are on their way. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page.
+| | App | What it is | Works on | Download |
+|---|---|---|---|---|
+| <img src="apps/kaizen-os/icon.png" width="48" alt=""> | **Kaizen OS** | A home screen with big type, live tiles, your plans with photos, and built-in Calendar, Notes, Tasks and Toolkit | Phones, foldables, tablets · Android 11+ | [**v1.3**](../../releases/tag/kaizen-os-v1.3) |
+| <img src="apps/kaizen-browser/icon.png" width="48" alt=""> | **Kaizen Browser** | A private browser with an ad and tracker blocker, private window, Spaces, and video and image saving | Phones, tablets · Android 11+ | [**v1.0**](../../releases/tag/kaizen-browser-v1.0) |
 
-Every app will appear on the [Releases](../../releases) page with:
+<p>
+  <img src="apps/kaizen-os/phone-today.png" width="220" alt="Kaizen OS, Today page">
+  <img src="apps/kaizen-os/phone-widgets-dark.png" width="220" alt="Kaizen OS, widgets in dark mode">
+</p>
+
+More apps are coming. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page.
+
+Every release on the [Releases](../../releases) page has:
 
 - the APK to download
 - what the app does and which devices it's made for
