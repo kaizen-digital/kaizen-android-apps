@@ -20,21 +20,36 @@ Most free apps pay for themselves with your attention and your data. These don't
 - **Small and fast.** Built lean, without heavy frameworks, so the APKs stay small and run well on older phones and budget TVs.
 - **Free.** No trials, no paid tiers, no locked features.
 
-Some of our apps go further and protect you on the web as well. Our TV home screens block ad and tracker domains, and Kaizen Browser shows which trackers a site loads.
+Some go further. Kaizen Browser blocks ads and trackers on every site and shows you what it stopped. Kaizen Calendar and Kaizen Vault don't even ask for internet access, so they can't send anything anywhere.
 
 Read the full [privacy policy](PRIVACY.md).
 
 ## Apps
 
+### Phone and tablet
+
 | | App | What it is | Works on | Download |
 |---|---|---|---|---|
 | <img src="apps/kaizen-os/icon.png" width="48" alt=""> | **Kaizen OS** | A home screen with big type, live tiles, your plans with photos, and built-in Calendar, Notes, Tasks and Toolkit | Phones, foldables, tablets · Android 11+ | [**v1.3**](../../releases/tag/kaizen-os-v1.3) |
 | <img src="apps/kaizen-browser/icon.png" width="48" alt=""> | **Kaizen Browser** | A private browser with an ad and tracker blocker, private window, Spaces, and video and image saving | Phones, tablets · Android 11+ | [**v1.0**](../../releases/tag/kaizen-browser-v1.0) |
+| <img src="apps/kaizen-calendar/icon.png" width="48" alt=""> | **Kaizen Calendar** | Your phone's calendars as bold photo cards. No internet access at all. | Phones · Android 7+ | [**v1.0**](../../releases/tag/kaizen-calendar-v1.0) |
+| <img src="apps/kaizen-hifi/icon.png" width="48" alt=""> | **Kaizen Hi-Fi** | A music player that shows exactly what you're hearing, with bit-perfect output to USB DACs | Phones · Android 7+ | [**v1.1**](../../releases/tag/kaizen-hifi-v1.1) |
+| <img src="apps/kaizen-vault/icon.png" width="48" alt=""> | **Kaizen Vault** | A safe-cracking game you play by feel: the phone is the dial, the vibration is the click | Phones, tablets · Android 11+ | [**v1.0.2**](../../releases/tag/kaizen-vault-v1.0.2) |
+
+### TV
+
+| | App | What it is | Works on | Download |
+|---|---|---|---|---|
+| <img src="apps/kaizen-os-tv/icon.png" width="48" alt=""> | **Kaizen OS TV** | An ad-free TV home screen: big type, live tiles, your favourite apps on number keys, sleep timer | Android TV, Google TV · 6.0+ | [**v1.3**](../../releases/tag/kaizen-os-tv-v1.3) |
+| <img src="apps/tv-push/icon.png" width="48" alt=""> | **TV Push** | A phone app that installs Kaizen OS TV (or any APK) on your TV over Wi-Fi and makes it the home screen | Phones · Android 8+ | [**v2.0**](../../releases/tag/tv-push-v2.0) |
 
 <p>
-  <img src="apps/kaizen-os/phone-today.png" width="220" alt="Kaizen OS, Today page">
-  <img src="apps/kaizen-os/phone-widgets-dark.png" width="220" alt="Kaizen OS, widgets in dark mode">
+  <img src="apps/kaizen-os/phone-today.png" width="200" alt="Kaizen OS">
+  <img src="apps/kaizen-calendar/up-next.png" width="200" alt="Kaizen Calendar">
+  <img src="apps/kaizen-hifi/now-playing.png" width="200" alt="Kaizen Hi-Fi">
+  <img src="apps/kaizen-vault/safe-01.png" width="200" alt="Kaizen Vault">
 </p>
+<p><img src="apps/kaizen-os-tv/tv-today.png" width="816" alt="Kaizen OS TV"></p>
 
 More apps are coming. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page.
 
