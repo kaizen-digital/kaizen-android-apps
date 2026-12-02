@@ -1,0 +1,4 @@
+# APKs go on the Releases page, not in the repo
+*.apk
+*.aab
+.DS_Store
