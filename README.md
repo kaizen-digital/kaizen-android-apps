@@ -41,12 +41,13 @@ Read the full [privacy policy](PRIVACY.md).
 | | App | What it is | Works on | Download |
 |---|---|---|---|---|
 | <img src="apps/kaizen-os-tv/icon.png" width="48" alt=""> | **Kaizen OS TV** | An ad-free TV home screen: big type, live tiles, your favourite apps on number keys, sleep timer. Install it from your phone with TV Push. | Android TV, Google TV · 6.0+ | [**v1.3**](../../releases/tag/kaizen-os-tv-v1.3) |
+| <img src="apps/haven/icon.png" width="48" alt=""> | **Haven** | A calm, ad-free TV home screen: your apps as big cards or a 3D Cover Flow strip, a sleep timer, app locks, and a photo with the time when idle | Android TV, Google TV · 6.0+ | [**v3.0**](../../releases/tag/haven-v3.0) |
 
 ### Phone to TV
 
 | | App | What it is | Works on | Download |
 |---|---|---|---|---|
-| <img src="apps/tv-push/icon.png" width="48" alt=""> | **TV Push** | Install any Android app on your TV straight from your phone, over Wi-Fi. No computer, no USB stick, no app store. Kaizen OS TV is built in as a one-tap new home screen. | Phone: Android 8+ · TV: Android TV, Google TV | [**v2.0**](../../releases/tag/tv-push-v2.0) |
+| <img src="apps/tv-push/icon.png" width="48" alt=""> | **TV Push** | Install any Android app on your TV straight from your phone, over Wi-Fi. No computer, no USB stick, no app store. Kaizen OS TV is built in as a one-tap new home screen, and Haven or any other launcher works too. | Phone: Android 8+ · TV: Android TV, Google TV | [**v2.0**](../../releases/tag/tv-push-v2.0) |
 
 <p>
   <img src="apps/kaizen-os/phone-today.png" width="200" alt="Kaizen OS">
@@ -57,6 +58,10 @@ Read the full [privacy policy](PRIVACY.md).
 <p>
   <img src="apps/kaizen-os-tv/tv-today.png" width="600" alt="Kaizen OS TV">
   <img src="apps/tv-push/phone-home.png" width="200" alt="TV Push">
+</p>
+<p>
+  <img src="apps/haven/classic.png" width="400" alt="Haven">
+  <img src="apps/haven/cover-flow.png" width="400" alt="Haven, Cover Flow">
 </p>
 
 More apps are coming. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page.
