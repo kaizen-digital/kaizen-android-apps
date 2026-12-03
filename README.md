@@ -121,6 +121,9 @@ No.
 **Which Android version do I need?**
 It depends on the app. Each release says which Android version it needs.
 
+**Do you make Mac apps too?**
+Yes. Free Mac apps and games, with the same rules, are in [kaizen-mac-apps](https://github.com/kaizen-digital/kaizen-mac-apps).
+
 ## About Kaizen
 
 Kaizen Digital Media is a one-founder studio in New Delhi. We design and build websites, Shopify stores and software for brands, and we've shipped for more than fifty of them.
@@ -131,6 +134,7 @@ These Android apps come from the same place as our free web apps, games and tool
 
 **More from Kaizen**
 
+- [Kaizen Mac Apps](https://github.com/kaizen-digital/kaizen-mac-apps): free Mac apps and games.
 - [Kaizen Studio](https://kaizendigitalmedia.co.in/studio/): a website builder where every template is made for one kind of business.
 - [Mev](https://kaizendigitalmedia.co.in/mev/): an assistant that works across your Mac by voice.
 - [Our work](https://kaizendigitalmedia.co.in/work/): websites we've built for brands.
