@@ -40,8 +40,13 @@ Read the full [privacy policy](PRIVACY.md).
 
 | | App | What it is | Works on | Download |
 |---|---|---|---|---|
-| <img src="apps/kaizen-os-tv/icon.png" width="48" alt=""> | **Kaizen OS TV** | An ad-free TV home screen: big type, live tiles, your favourite apps on number keys, sleep timer | Android TV, Google TV · 6.0+ | [**v1.3**](../../releases/tag/kaizen-os-tv-v1.3) |
-| <img src="apps/tv-push/icon.png" width="48" alt=""> | **TV Push** | A phone app that installs Kaizen OS TV (or any APK) on your TV over Wi-Fi and makes it the home screen | Phones · Android 8+ | [**v2.0**](../../releases/tag/tv-push-v2.0) |
+| <img src="apps/kaizen-os-tv/icon.png" width="48" alt=""> | **Kaizen OS TV** | An ad-free TV home screen: big type, live tiles, your favourite apps on number keys, sleep timer. Install it from your phone with TV Push. | Android TV, Google TV · 6.0+ | [**v1.3**](../../releases/tag/kaizen-os-tv-v1.3) |
+
+### Phone to TV
+
+| | App | What it is | Works on | Download |
+|---|---|---|---|---|
+| <img src="apps/tv-push/icon.png" width="48" alt=""> | **TV Push** | Install any Android app on your TV straight from your phone, over Wi-Fi. No computer, no USB stick, no app store. Kaizen OS TV is built in as a one-tap new home screen. | Phone: Android 8+ · TV: Android TV, Google TV | [**v2.0**](../../releases/tag/tv-push-v2.0) |
 
 <p>
   <img src="apps/kaizen-os/phone-today.png" width="200" alt="Kaizen OS">
@@ -49,7 +54,10 @@ Read the full [privacy policy](PRIVACY.md).
   <img src="apps/kaizen-hifi/now-playing.png" width="200" alt="Kaizen Hi-Fi">
   <img src="apps/kaizen-vault/safe-01.png" width="200" alt="Kaizen Vault">
 </p>
-<p><img src="apps/kaizen-os-tv/tv-today.png" width="816" alt="Kaizen OS TV"></p>
+<p>
+  <img src="apps/kaizen-os-tv/tv-today.png" width="600" alt="Kaizen OS TV">
+  <img src="apps/tv-push/phone-home.png" width="200" alt="TV Push">
+</p>
 
 More apps are coming. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page.
 
@@ -71,7 +79,7 @@ Every release on the [Releases](../../releases) page has:
 
 ### On an Android TV or Google TV
 
-- **Easiest:** download the APK on your phone, then send it to the TV with a file-sending app (for example *Send Files to TV*) and open it there.
+- **Easiest, with [TV Push](../../releases/tag/tv-push-v2.0):** install TV Push on your phone, turn on network or wireless debugging on the TV once (TV Push shows you how), then pick the app in TV Push. It sends it to the TV over Wi-Fi. Kaizen OS TV is built in.
 - **With a computer:** turn on Developer options and USB or network debugging on the TV, then run:
 
   ```bash
